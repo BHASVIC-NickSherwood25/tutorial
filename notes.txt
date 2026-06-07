@@ -1,0 +1,22 @@
+
+
+Class X extends Y: inheritance 
+
+Right click myWorld to set bg img 
+
+Prepare method to setup actors before running 
+
+Semi colon end of command unless condition statement 
+
+Data type: type of information that is being stored 
+
+The void in method is “return type” 
+
+Change "world" / background with Greenfoot.setWorld(new WorldX())
+
+Detect Key Presses with Greenfoot.isKeyDown("up")
+
+Detect mouse info with Greenfoot.getMouseInfo()
+	- can then use getX() or getY() for mouse pos
+
+Detect mouse clicks with Greenfoot.mouseClicked() or Greenfoot.mousePressed()
